@@ -57,6 +57,9 @@
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/111571847" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <div class="page-bg" aria-hidden="true"></div>
@@ -79,7 +82,15 @@
         <a href="#approach">Подход</a>
         <a href="#news">Материалы</a>
         <a href="#audit">AI-аудит</a>
-      </nav>
+      </nav><details class="mnav"><summary aria-label="Меню"><span></span><span></span><span></span></summary><nav class="nav" aria-label="Main navigation">
+        <a href="/services/">Услуги</a>
+        <a href="#solutions">Решения</a>
+        <a href="#dashboard">Система</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#approach">Подход</a>
+        <a href="#news">Материалы</a>
+        <a href="#audit">AI-аудит</a>
+      </nav><a class="mnav-cta" href="https://t.me/chilbilove" target="_blank" rel="noopener noreferrer">AI-аудит</a></details>
       <a class="header-cta" href="https://t.me/chilbilove" target="_blank" rel="noopener noreferrer">AI-аудит</a>
     </div>
   </header>
@@ -100,23 +111,34 @@
           </div>
         </div>
 
-        <div class="hero-panel" aria-label="AI automation visual">
+        <div class="hero-panel" aria-label="Как устроен типовой сценарий">
           <div class="panel-top">
-            <span>Статус системы</span>
-            <strong>Работает</strong>
+            <span>Типовой сценарий</span>
+            <strong>пример</strong>
           </div>
-          <div class="ai-core">
-            <div class="core-mark">AI</div>
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-          </div>
-          <div class="flow-card flow-a"><small>Вход</small><strong>Заявки</strong></div>
-          <div class="flow-card flow-b"><small>Знания</small><strong>RAG</strong></div>
-          <div class="flow-card flow-c"><small>Действие</small><strong>n8n</strong></div>
-          <div class="flow-card flow-d"><small>Результат</small><strong>CRM</strong></div>
-          <div class="panel-bottom">
-            <div><span>Уровень автоматизации</span><strong>82%</strong></div>
-            <div><span>Сэкономлено ручной работы</span><strong>34 ч</strong></div>
+          <ol class="flow">
+            <li><span class="n">1</span><div>
+              <b>Приходит обращение</b>
+              <span>Почта, форма на сайте, мессенджер или звонок — в одну точку.</span>
+            </div></li>
+            <li><span class="n">2</span><div>
+              <b>Ассистент находит ответ в ваших документах</b>
+              <span>Регламенты, прайсы, договоры. Отвечает по ним, а не по памяти модели.</span>
+              <span class="tag">RAG</span>
+            </div></li>
+            <li><span class="n">3</span><div>
+              <b>Выполняется действие</b>
+              <span>Счёт, заявка, запись в календарь, уведомление ответственному.</span>
+              <span class="tag">n8n</span>
+            </div></li>
+            <li><span class="n">4</span><div>
+              <b>Результат ложится в вашу систему</b>
+              <span>CRM или ERP — чтобы в отчётах было видно, что и кем закрыто.</span>
+            </div></li>
+          </ol>
+          <p class="panel-note">Схема типового проекта. Состав шагов и системы подбираются
+          на AI-аудите под ваши процессы.</p>
+        </div>
           </div>
         </div>
       </div>
